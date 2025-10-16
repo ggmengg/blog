@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}新增文章{% endblock %}
+{% block content %}
+    <h2>新增文章</h2>
+    <form method="POST">
+        <p>標題：<br><input type="text" name="title" required></p>
+        <p>作者：<br><input type="text" name="author" required></p>
+        <p>內容：<br><textarea name="content" rows="6" cols="50" required></textarea></p>
+        <p><button type="submit">送出</button></p>
+    </form>
+    <p><a href="{{ url_for('index') }}">返回首頁</a></p>
+{% endblock %}
